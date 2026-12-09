@@ -13,3 +13,7 @@
 header .brand img{width:142px;height:auto}footer img{width:58px;height:auto;object-fit:contain}@media(max-width:700px){header .brand img{width:100px}footer img{width:58px}}
 
 .experience > div:first-child .note{font-family:Georgia,'Times New Roman',serif;font-style:italic;line-height:1.65;letter-spacing:0;color:#302e2a}
+/* Volver al inicio: mismo control visual que aforo.co. */
+.back-to-top{right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));width:52px;height:52px;padding:0;border:1px solid rgba(255,255,255,.8);border-radius:50%;background:rgba(40,36,178,.97);box-shadow:0 8px 24px rgba(0,0,0,.22)}
+.back-to-top svg{display:block;width:22px;height:22px}
+@media(max-width:600px){.back-to-top{width:48px;height:48px;right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px))}}
