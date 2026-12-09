@@ -8,3 +8,6 @@
 .panel input,.panel textarea{font-family:Georgia,'Times New Roman',serif;font-size:1.08rem;line-height:1.55;letter-spacing:.005em;color:#181716}
 .panel input::placeholder,.panel textarea::placeholder{font-family:Georgia,'Times New Roman',serif;font-style:italic;color:#625f58;opacity:1}
 @media(max-width:760px){.panel input,.panel textarea{font-size:1rem}.back-to-top{width:42px;height:42px;right:8px;bottom:8px;opacity:.92}.back-to-top svg{width:20px;height:20px}.panel{padding-bottom:4.5rem}}
+
+/* Proporciones del encabezado y el pie de aforo.co. */
+header .brand img{width:142px;height:auto}footer img{width:58px;height:auto;object-fit:contain}@media(max-width:700px){header .brand img{width:100px}footer img{width:58px}}
